@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f5fb;
+    color: #222;
+}
+
+header {
+    background: #211b4d;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #a99cff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #30256e, #725cf5);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    margin-bottom: 15px;
+}
+
+.hero p {
+    line-height: 1.7;
+}
+
+.analyzer {
+    background: white;
+    width: 80%;
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 35px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000012;
+}
+
+.analyzer h2 {
+    margin-bottom: 25px;
+}
+
+input {
+    display: block;
+    margin: 20px auto;
+    padding: 12px;
+    max-width: 100%;
+}
+
+button {
+    background: #6652e8;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #4935c5;
+}
+
+button:disabled {
+    opacity: 0.6;
+}
+
+.results {
+    width: 80%;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    display: none;
+}
+
+.results h2 {
+    margin-bottom: 20px;
+}
+
+.results h3 {
+    margin: 20px 0 12px;
+}
+
+.skill {
+    display: inline-block;
+    background: #e9e5ff;
+    color: #4834b6;
+    padding: 9px 15px;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+.job {
+    padding: 18px;
+    margin: 12px 0;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.job h4 {
+    color: #4935c5;
+    margin-bottom: 8px;
+}
+
+.about {
+    text-align: center;
+    padding: 50px 20px;
+    line-height: 1.8;
+}
+
+footer {
+    background: #211b4d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .analyzer,
+    .results {
+        width: 92%;
+    }
+
+}

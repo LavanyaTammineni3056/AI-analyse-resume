@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Resume Analyzer</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h2>CareerLens</h2>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#analyzer">Resume Analyzer</a>
+            <a href="#about">About</a>
+        </nav>
+
+    </header>
+
+
+    <section class="hero">
+
+        <h1>AI Resume Analyzer</h1>
+
+        <h2>Find Your Perfect Career Opportunity</h2>
+
+        <p>
+            Upload your resume and discover your skills,
+            matching jobs and career opportunities.
+        </p>
+
+    </section>
+
+
+    <section class="analyzer" id="analyzer">
+
+        <h2>Upload Your Resume</h2>
+
+        <form id="resumeForm">
+
+            <input
+                type="file"
+                name="resume"
+                id="resume"
+                accept=".pdf,.docx"
+                required
+            >
+
+            <button type="submit" id="analyzeBtn">
+                Analyze Resume
+            </button>
+
+        </form>
+
+        <p id="status"></p>
+
+    </section>
+
+
+    <section class="results" id="results">
+
+        <h2>Resume Analysis Results</h2>
+
+        <h3>Your Skills</h3>
+
+        <div id="skills"></div>
+
+        <h3>Recommended Jobs</h3>
+
+        <div id="jobs"></div>
+
+    </section>
+
+
+    <section class="about" id="about">
+
+        <h2>About CareerLens</h2>
+
+        <p>
+            CareerLens helps students analyze their resumes,
+            identify technical skills and discover suitable
+            career opportunities.
+        </p>
+
+    </section>
+
+
+    <footer>
+
+        <p>CareerLens | AI Resume Analyzer Project</p>
+
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
